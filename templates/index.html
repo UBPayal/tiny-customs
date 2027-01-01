@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tiny Customs | Little Things, Made with Love</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div id="cart-notification" class="cart-notification"></div>
+    <div class="announcement">
+        Little things, made with love. ♡
+    </div>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="/" class="logo">tiny customs<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Collections</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#cart">My Cart 🛍️ (<span id="cart-count">0</span>)</a></li>
+            </ul>
+
+            <a href="https://www.instagram.com/tinycustoms4you/"
+               target="_blank" rel="noopener" class="nav-button">
+                Instagram ♡
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="eyebrow">MADE WITH LOVE, JUST FOR YOU</p>
+
+            <h1>
+                Gifts that make<br>
+                hearts <span>smile.</span>
+            </h1>
+
+            <p class="hero-description">
+                Thoughtful little surprises, handmade creations
+                and personalized gifts to make every moment special.
+            </p>
+
+            <a href="#categories" class="primary-button">
+                Explore our collection →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=900"
+                 alt="Beautiful gift box with ribbon">
+        </div>
+
+    </section>
+
+    <!-- Categories -->
+    <section class="categories section" id="categories">
+
+        <div class="section-heading">
+            <p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p>
+            <h2>Find your kind of <span>happy.</span></h2>
+            <p>Thoughtfully created gifts for your favourite people.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+ <img src="{{ url_for('static', filename='images/a.png') }}"                     alt="Flower bouquet">
+                <h3>Handmade Bouquets</h3>
+                <a href="#categories">Explore collection →</a>
+            </div>
+
+            <div class="category-card">
+        <img src="{{ url_for('static', filename='images/b.png') }}"
+                     alt="Gift box">
+                <h3>Gift Boxes</h3>
+                <a href="#categories">Explore collection →</a>
+            </div>
+
+            <div class="category-card">
+        <img src="{{ url_for('static', filename='images/c.png') }}"
+                     alt="Personalized gift">
+                <h3>Customized Gifts</h3>
+                <a href="#categories">Explore collection →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+ <!-- Product 1 -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="{{ url_for('static', filename='images/gift1.png') }}" alt="Dollie Love Bouquet">
+    </div>
+    <div class="product-info">
+        <h3>Dollie Love Bouquet</h3>
+        <p class="product-description">
+            A dreamy bouquet filled with adorable little dolls, made to bring a big smile.
+        </p>
+        <p class="price">₹1,999</p>
+        <button class="add-cart" onclick="addToCart('Dollie Love Bouquet', 1999)">
+            Add to Cart +
+        </button>
+    </div>
+</div>
+
+<!-- Product 2 -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="{{ url_for('static', filename='images/gift2.jpg') }}" alt="Cheers & Blooms Bouquet">
+    </div>
+    <div class="product-info">
+        <h3>Cheers & Blooms Bouquet</h3>
+        <p class="product-description">
+            A unique surprise bouquet that makes every celebration extra special.
+        </p>
+        <p class="price">₹2,999</p>
+        <button class="add-cart" onclick="addToCart('Cheers & Blooms Bouquet', 2999)">
+            Add to Cart +
+        </button>
+    </div>
+</div>
+
+<!-- Product 3 -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="{{ url_for('static', filename='images/gift3.jpg') }}" alt="Mini Bloom Keychain Bouquet">
+    </div>
+    <div class="product-info">
+        <h3>Mini Bloom Keychain Bouquet</h3>
+        <p class="product-description">
+            A tiny bundle of happiness, perfect for gifting or keeping close.
+        </p>
+        <p class="price">₹199</p>
+        <button class="add-cart" onclick="addToCart('Mini Bloom Keychain Bouquet', 199)">
+            Add to Cart +
+        </button>
+    </div>
+</div>
+
+<!-- Product 4 -->
+<div class="product-card">
+    <div class="product-image">
+        <img src="{{ url_for('static', filename='images/gift4.png') }}" alt="Girly Goodies Hamper">
+    </div>
+
+    <div class="product-info">
+        <h3>Girly Goodies Hamper</h3>
+
+        <p class="product-description">
+            For the girlies who love chocolates, cute accessories and all things pretty!
+        </p>
+
+        <p class="price">₹499</p>
+
+        <button class="add-cart" onclick="addToCart('Girly Goodies Hamper', 499)">
+            Add to Cart +
+        </button>
+    </div>
+</div>
+
+
+    <!-- Shopping Cart -->
+    <section class="cart-section section" id="cart">
+
+        <div class="section-heading">
+            <p class="eyebrow">YOUR LITTLE COLLECTION</p>
+            <h2>Your <span>Shopping Cart.</span></h2>
+            <p>All your favourite gifts in one place.</p>
+        </div>
+
+        <div class="cart-container">
+
+            <div id="cart-items">
+                <p class="empty-cart">
+                    Your cart is waiting for some love! ♡
+                </p>
+            </div>
+
+            <div class="cart-total">
+                <h3>Total: <span id="cart-total">₹0</span></h3>
+
+                <button class="checkout-button" onclick="checkout()">
+                    Order on WhatsApp ♡
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Custom Gifts Banner -->
+    <section class="custom-banner" id="about">
+
+        <p class="eyebrow">YOUR THOUGHTS, OUR CREATIONS</p>
+
+        <h2>Have something special<br>in mind?</h2>
+
+        <p>Tell us what you're dreaming of. Let's make it happen!</p>
+
+        <a href="https://wa.me/919901998184?text=Hello%20Tiny%20Customs!%20I%20have%20an%20idea%20for%20a%20customized%20gift."
+           target="_blank"
+           rel="noopener"
+           class="primary-button">
+            Let's create something ♡
+        </a>
+
+    </section>
+    <!-- Ordering Section -->
+<section class="delivery-section">
+
+    <h2>Ordering Made Easy ♡</h2>
+
+    <p>Choose your favourites, add them to your cart and place your order through WhatsApp!</p>
+
+</section>
+    <!-- Footer -->
+    <footer>
+
+        <h2>tiny customs<span>.</span></h2>
+
+        <p>Little Things, Made with Love.</p>
+
+        <a href="https://www.instagram.com/tinycustoms4you/"
+           target="_blank" rel="noopener">
+            @tinycustoms4you
+        </a>
+
+        <p class="copyright">
+            © 2027 Tiny Customs. Made with ♡
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
