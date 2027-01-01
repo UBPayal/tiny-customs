@@ -102,77 +102,88 @@
     </section>
 
     <!-- Best Sellers -->
- <!-- Product 1 -->
-<div class="product-card">
-    <div class="product-image">
-        <img src="{{ url_for('static', filename='images/gift1.png') }}" alt="Dollie Love Bouquet">
-    </div>
-    <div class="product-info">
-        <h3>Dollie Love Bouquet</h3>
-        <p class="product-description">
-            A dreamy bouquet filled with adorable little dolls, made to bring a big smile.
-        </p>
-        <p class="price">₹1,999</p>
-        <button class="add-cart" onclick="addToCart('Dollie Love Bouquet', 1999)">
-            Add to Cart +
-        </button>
-    </div>
-</div>
+ 
+<!-- Best Sellers -->
+<section class="bestsellers section" id="bestsellers">
 
-<!-- Product 2 -->
-<div class="product-card">
-    <div class="product-image">
-        <img src="{{ url_for('static', filename='images/gift2.jpg') }}" alt="Cheers & Blooms Bouquet">
-    </div>
-    <div class="product-info">
-        <h3>Cheers & Blooms Bouquet</h3>
-        <p class="product-description">
-            A unique surprise bouquet that makes every celebration extra special.
-        </p>
-        <p class="price">₹2,999</p>
-        <button class="add-cart" onclick="addToCart('Cheers & Blooms Bouquet', 2999)">
-            Add to Cart +
-        </button>
-    </div>
-</div>
-
-<!-- Product 3 -->
-<div class="product-card">
-    <div class="product-image">
-        <img src="{{ url_for('static', filename='images/gift3.jpg') }}" alt="Mini Bloom Keychain Bouquet">
-    </div>
-    <div class="product-info">
-        <h3>Mini Bloom Keychain Bouquet</h3>
-        <p class="product-description">
-            A tiny bundle of happiness, perfect for gifting or keeping close.
-        </p>
-        <p class="price">₹199</p>
-        <button class="add-cart" onclick="addToCart('Mini Bloom Keychain Bouquet', 199)">
-            Add to Cart +
-        </button>
-    </div>
-</div>
-
-<!-- Product 4 -->
-<div class="product-card">
-    <div class="product-image">
-        <img src="{{ url_for('static', filename='images/gift4.png') }}" alt="Girly Goodies Hamper">
+    <div class="section-heading">
+        <p class="eyebrow">MADE WITH LOVE</p>
+        <h2>Our <span>Lovely Gifts.</span></h2>
+        <p>Little surprises to make someone's day special.</p>
     </div>
 
-    <div class="product-info">
-        <h3>Girly Goodies Hamper</h3>
+    <div class="product-grid">
 
-        <p class="product-description">
-            For the girlies who love chocolates, cute accessories and all things pretty!
-        </p>
+        <!-- Product 1 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="{{ url_for('static', filename='images/gift1.png') }}" alt="Dollie Love Bouquet">
+            </div>
+            <div class="product-info">
+                <h3>Dollie Love Bouquet</h3>
+                <p class="product-description">
+                    A dreamy bouquet filled with adorable little dolls, made to bring a big smile.
+                </p>
+                <p class="price">₹1,999</p>
+                <button class="add-cart" onclick="addToCart('Dollie Love Bouquet', 1999)">
+                    Add to Cart +
+                </button>
+            </div>
+        </div>
 
-        <p class="price">₹499</p>
+        <!-- Product 2 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="{{ url_for('static', filename='images/gift2.jpg') }}" alt="Cheers & Blooms Bouquet">
+            </div>
+            <div class="product-info">
+                <h3>Cheers & Blooms Bouquet</h3>
+                <p class="product-description">
+                    A unique surprise bouquet that makes every celebration extra special.
+                </p>
+                <p class="price">₹2,999</p>
+                <button class="add-cart" onclick="addToCart('Cheers & Blooms Bouquet', 2999)">
+                    Add to Cart +
+                </button>
+            </div>
+        </div>
 
-        <button class="add-cart" onclick="addToCart('Girly Goodies Hamper', 499)">
-            Add to Cart +
-        </button>
+        <!-- Product 3 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="{{ url_for('static', filename='images/gift3.jpg') }}" alt="Mini Bloom Keychain Bouquet">
+            </div>
+            <div class="product-info">
+                <h3>Mini Bloom Keychain Bouquet</h3>
+                <p class="product-description">
+                    A tiny bundle of happiness, perfect for gifting or keeping close.
+                </p>
+                <p class="price">₹199</p>
+                <button class="add-cart" onclick="addToCart('Mini Bloom Keychain Bouquet', 199)">
+                    Add to Cart +
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="{{ url_for('static', filename='images/gift4.png') }}" alt="Girly Goodies Hamper">
+            </div>
+            <div class="product-info">
+                <h3>Girly Goodies Hamper</h3>
+                <p class="product-description">
+                    For the girlies who love chocolates, cute accessories and all things pretty!
+                </p>
+                <p class="price">₹499</p>
+                <button class="add-cart" onclick="addToCart('Girly Goodies Hamper', 499)">
+                    Add to Cart +
+                </button>
+            </div>
+        </div>
+
     </div>
-</div>
+</section>
 
 
     <!-- Shopping Cart -->
